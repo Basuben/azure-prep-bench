@@ -28,7 +28,7 @@ Progress is saved in your browser with `localStorage`. Nothing leaves your devic
 
 ## Prompt engineering notes
 
-The content was produced with Claude using prompts that were short, specific and checked.
+The content was produced with an AI assistant using prompts that were short, specific and checked.
 
 1. **Anchor to the outline.** Ask for questions per skill area from the official outline, with the target share of each, so coverage matches the exam instead of drifting toward easy topics.
 2. **Set the rules up front.** Write original questions, no real exam items, four options, one or two correct answers, and an explanation that also rules out the nearest wrong option.
